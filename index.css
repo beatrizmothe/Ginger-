@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header .header2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 1000px;
+    background-color: #fff;
+
+}
+
+.redesociais {
+    text-align: center;
+}
+
+.container {
+    background-color: #fc6998;
+    text-align: center;
+}
+
+.container nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    list-style-type: none;
+}
+
+.container nav ul li a:hover {
+    background-color: #f7cac9;
+    color: #fff;
+    transition: .2s;
+
+}
+
+.container nav ul li a {
+    color: black;
+    padding: 20px 40px;
+    text-decoration: none;
+    display: block;
+
+}
+
+h2{
+    text-align: center;
+    color: #e0115f
+}
+
+.galeria {
+    display: flex;
+    justify-content: center; 
+    gap: 40px; 
+    flex-wrap: wrap; 
+    margin-top: 30px;
+}
+
+.foto {
+    width: 350px; 
+    max-width: 100%; 
+    border-radius: 10px;
+}
+
+@media (max-width:768px){
+    .top-header .interface {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 0 auto;
+        max-width: 600px;
+        background-color: #fff;
+        padding: 8px;
+
+    }
+    
+    .galeria {
+        grid-template-columns:auto;
+        gap:0;
+    }
+}
+
+@media (max-width:425px){
+    .header {
+        font-size: 10px ;
+    }
+    
+    
+
+}
+

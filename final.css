@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-roupas {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    grid-template-rows: repeat(4);
+    gap: 0.5rem;
+    justify-content: center;
+}
+
+a {
+    display: flex;
+    justify-content: center;
+
+}
+
+h2,
+h3,
+h5 {
+    text-align: center;
+    color: #e0115f
+}
+
+.formulario {
+    background-color: white;
+    padding: 100px;
+    width: 100%;
+    color: #e0115f;
+
+}
+
+.enviar {
+    text-align: center;
+}
+
+.footer {
+    text-align: center;
+    background-color: #e0115f;
+    color: white;
+    border: 8px;
+    padding: 2px;
+}
+
+img {
+    width: 300px;
+}
+
+
+@media (max-width:768px) {
+    .container-roupas {
+        grid-template-columns: auto;
+    }
+
+}
+
+
+
+@media (max-width:425px) {
+    span {
+        display: block;
+    }
+}

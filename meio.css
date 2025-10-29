@@ -1,0 +1,27 @@
+.sobre1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+li {
+    list-style: none;
+
+}
+
+
+section {
+    text-align: center;
+    color: #e0115f;
+}
+
+.tabela {
+    display: flex;
+    justify-content: center;
+}
+
+table {
+
+    color: #e0115f;
+    border-color: #e0115f;
+}
